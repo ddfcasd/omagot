@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Locket Real</string>
+    <string name="title_activity_main">Locket Real</string>
+    <string name="package_name">com.locketreal.app</string>
+    <string name="custom_url_scheme">com.locketreal.app</string>
+</resources>

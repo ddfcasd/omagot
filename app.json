@@ -1,0 +1,10 @@
+{
+  "android": {
+    "package": "com.anonymous.locketdio"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "0f9843a0-7b71-4144-92a0-708d8c3bd4f1"
+    }
+  }
+}
